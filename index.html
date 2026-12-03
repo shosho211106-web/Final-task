@@ -1,0 +1,4047 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>التجارة الإلكترونية</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf2f5;
+    color: #263746;
+    line-height: 1.9;
+    transition: 0.4s;
+}
+
+/* القائمة العلوية */
+
+nav {
+    background: #10283f;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e5b95c;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    background: linear-gradient(135deg, #10283f, #087f83);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+}
+
+.hero .small {
+    color: #e5b95c;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.hero p {
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.welcome-btn {
+    background: #e5b95c;
+    color: #10283f;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* مربع رسالة الترحيب */
+
+.welcome-message {
+    display: none;
+    background: #e5b95c;
+    color: #10283f;
+    padding: 15px;
+    margin: 20px auto 0;
+    max-width: 500px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* محتوى الصفحة */
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(16,40,63,0.08);
+    border-top: 4px solid #087f83;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #087f83;
+    font-size: 24px;
+    border-bottom: 2px solid #e5b95c;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #10283f;
+}
+
+p {
+    text-align: justify;
+}
+
+ul {
+    padding-right: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* الصورة */
+
+.image-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* الجدول */
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th {
+    background: #10283f;
+    color: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #dce3e9;
+}
+
+tr:nth-child(even) {
+    background: #eaf4f4;
+}
+
+/* الروابط */
+
+a {
+    color: #087f83;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #bd8d2c;
+}
+
+/* الأزرار الإضافية */
+
+.actions {
+    text-align: center;
+    margin: 30px;
+}
+
+.actions button {
+    background: #087f83;
+    color: white;
+    margin: 5px;
+}
+
+/* نهاية الصفحة */
+
+footer {
+    background: #10283f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* الوضع الداكن */
+
+.dark {
+    background: #111d2a;
+    color: white;
+}
+
+.dark .card {
+    background: #203247;
+    color: white;
+}
+
+.dark h2 {
+    color: #5dd4ce;
+}
+
+.dark h3 {
+    color: #e5c16b;
+}
+
+.dark tr:nth-child(even) {
+    background: #30465c;
+}
+
+.dark td {
+    border-color: #52677b;
+}
+
+.dark a {
+    color: #70dcd6;
+}
+
+/* تنسيق الموبايل */
+
+@media(max-width:600px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .image-box img {
+        height: 220px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- القائمة -->
+
+<nav>
+    <a href="#intro">المقدمة</a>
+    <a href="#topic">الموضوع</a>
+    <a href="#platforms">المنصات</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<!-- الواجهة الرئيسية -->
+
+<header class="hero">
+
+    <p class="small">INTERNET APPLICATIONS</p>
+
+    <h1>التجارة الإلكترونية</h1>
+
+    <p>عالم التسوق والبيع عبر الإنترنت</p>
+
+    <p>إعداد الطالبة: علياء عاطف محمد محمود</p>
+
+    <p>الرقم الجامعي: 2502342</p>
+
+    <p>المقرر: تطبيقات الإنترنت والمنصات الإلكترونية</p>
+
+    <button class="welcome-btn" onclick="welcome()">
+        رسالة ترحيب ❤️
+    </button>
+
+    <div id="message" class="welcome-message">
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- المقدمة -->
+
+    <section class="card" id="intro">
+
+        <h2>01 | المقدمة</h2>
+
+        <p>
+        أصبحت التجارة الإلكترونية من أهم مظاهر التطور
+        التكنولوجي في العصر الحديث، حيث ساعدت شبكة الإنترنت
+        على تغيير الطريقة التي يتم بها شراء وبيع المنتجات
+        والخدمات. وأصبح بإمكان الأفراد والشركات إجراء
+        المعاملات التجارية بسهولة دون الحاجة إلى زيارة
+        المتاجر التقليدية.
+        </p>
+
+    </section>
+
+    <!-- الموضوع -->
+
+    <section class="card" id="topic">
+
+        <h2>02 | مفهوم التجارة الإلكترونية</h2>
+
+        <p>
+        التجارة الإلكترونية هي عملية بيع وشراء المنتجات
+        والخدمات باستخدام الإنترنت والمنصات الرقمية.
+        وتشمل عرض المنتجات واستقبال الطلبات وإتمام عمليات
+        الدفع الإلكتروني وتوصيل المنتجات إلى العملاء.
+        </p>
+
+        <h3>أنواع التجارة الإلكترونية</h3>
+
+        <ul>
+            <li><strong>B2C:</strong> البيع من الشركات إلى المستهلكين.</li>
+            <li><strong>B2B:</strong> المعاملات التجارية بين الشركات.</li>
+            <li><strong>C2C:</strong> البيع والشراء بين الأفراد.</li>
+            <li><strong>C2B:</strong> تقديم الأفراد خدماتهم للشركات.</li>
+        </ul>
+
+        <h3>أهمية التجارة الإلكترونية</h3>
+
+        <p>
+        تساعد التجارة الإلكترونية على توفير الوقت والجهد،
+        وتسمح للعملاء بالتسوق في أي وقت ومن أي مكان.
+        كما تساعد الشركات على الوصول إلى عدد أكبر من العملاء
+        وزيادة فرص البيع وتقليل بعض تكاليف التشغيل.
+        </p>
+
+        <h3>مميزات التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>سهولة الاستخدام.</li>
+            <li>توفير الوقت والجهد.</li>
+            <li>تنوع المنتجات.</li>
+            <li>مقارنة الأسعار بسهولة.</li>
+            <li>الوصول إلى الأسواق العالمية.</li>
+        </ul>
+
+        <h3>عيوب التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>مخاطر الاحتيال الإلكتروني.</li>
+            <li>تأخر الشحن أحيانًا.</li>
+            <li>مشكلات الدفع الإلكتروني.</li>
+            <li>عدم فحص المنتج قبل الشراء.</li>
+        </ul>
+
+    </section>
+
+    <!-- المنصات والصورة -->
+
+    <section class="card" id="platforms">
+
+        <h2>03 | منصات التجارة الإلكترونية</h2>
+
+        <p>
+        توجد العديد من المنصات التي تساعد على ممارسة
+        التجارة الإلكترونية، مثل أمازون وإيباي وشوبيفاي.
+        وتوفر هذه المنصات خدمات عرض المنتجات وإدارة الطلبات
+        والتواصل مع العملاء.
+        </p>
+
+        <div class="image-box">
+
+            <img
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
+            alt="صورة توضح التسوق والتجارة الإلكترونية">
+
+        </div>
+
+    </section>
+
+    <!-- الجدول -->
+
+    <section class="card">
+
+        <h2>04 | مقارنة بين المنصات</h2>
+
+        <div class="table-box">
+
+            <table>
+
+                <tr>
+                    <th>اسم المنصة</th>
+                    <th>الغرض الأساسي</th>
+                    <th>نوع التجارة</th>
+                </tr>
+
+                <tr>
+                    <td>أمازون</td>
+                    <td>التسوق عبر الإنترنت</td>
+                    <td>B2C</td>
+                </tr>
+
+                <tr>
+                    <td>إيباي</td>
+                    <td>بيع وشراء المنتجات</td>
+                    <td>C2C</td>
+                </tr>
+
+                <tr>
+                    <td>شوبيفاي</td>
+                    <td>إنشاء المتاجر الإلكترونية</td>
+                    <td>B2C</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- الخاتمة -->
+
+    <section class="card">
+
+        <h2>05 | الخاتمة</h2>
+
+        <p>
+        في الختام، أصبحت التجارة الإلكترونية جزءًا مهمًا
+        من الحياة اليومية، حيث ساهمت في تسهيل عمليات البيع
+        والشراء وتوفير فرص جديدة للأفراد والشركات.
+        ومع استمرار التطور التكنولوجي، من المتوقع أن
+        تزداد أهمية التجارة الإلكترونية في المستقبل.
+        </p>
+
+    </section>
+
+    <!-- المراجع -->
+
+    <section class="card" id="references">
+
+        <h2>06 | المراجع</h2>
+
+        <ul>
+
+            <li>
+                <a href="https://www.amazon.com" target="_blank">
+                    موقع أمازون
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.ebay.com" target="_blank">
+                    موقع إيباي
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.shopify.com" target="_blank">
+                    موقع شوبيفاي
+                </a>
+            </li>
+
+        </ul>
+
+    </section>
+
+</div>
+
+<!-- الأزرار -->
+
+<div class="actions">
+
+    <button onclick="changeMode()">
+        تغيير لون الخلفية
+    </button>
+
+    <button onclick="goTop()">
+        العودة إلى الأعلى ↑
+    </button>
+
+</div>
+
+<footer>
+
+    <p>التجارة الإلكترونية</p>
+
+    <p>تم إعداد البحث باستخدام HTML و CSS و JavaScript</p>
+
+    <p>2026</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script>
+
+// إظهار رسالة الترحيب
+function welcome() {
+
+    let message = document.getElementById("message");
+
+    message.style.display = "block";
+
+    message.innerHTML =
+    "❤️ أهلاً وسهلاً بكم في بحث التجارة الإلكترونية، نتمنى لكم قراءة ممتعة ❤️";
+
+}
+
+// تغيير لون الخلفية
+function changeMode() {
+
+    document.body.classList.toggle("dark");
+
+}
+
+// العودة إلى أعلى الصفحة
+function goTop() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>التجارة الإلكترونية</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf2f5;
+    color: #263746;
+    line-height: 1.9;
+    transition: 0.4s;
+}
+
+/* القائمة العلوية */
+
+nav {
+    background: #10283f;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e5b95c;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    background: linear-gradient(135deg, #10283f, #087f83);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+}
+
+.hero .small {
+    color: #e5b95c;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.hero p {
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.welcome-btn {
+    background: #e5b95c;
+    color: #10283f;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* مربع رسالة الترحيب */
+
+.welcome-message {
+    display: none;
+    background: #e5b95c;
+    color: #10283f;
+    padding: 15px;
+    margin: 20px auto 0;
+    max-width: 500px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* محتوى الصفحة */
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(16,40,63,0.08);
+    border-top: 4px solid #087f83;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #087f83;
+    font-size: 24px;
+    border-bottom: 2px solid #e5b95c;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #10283f;
+}
+
+p {
+    text-align: justify;
+}
+
+ul {
+    padding-right: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* الصورة */
+
+.image-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* الجدول */
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th {
+    background: #10283f;
+    color: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #dce3e9;
+}
+
+tr:nth-child(even) {
+    background: #eaf4f4;
+}
+
+/* الروابط */
+
+a {
+    color: #087f83;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #bd8d2c;
+}
+
+/* الأزرار الإضافية */
+
+.actions {
+    text-align: center;
+    margin: 30px;
+}
+
+.actions button {
+    background: #087f83;
+    color: white;
+    margin: 5px;
+}
+
+/* نهاية الصفحة */
+
+footer {
+    background: #10283f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* الوضع الداكن */
+
+.dark {
+    background: #111d2a;
+    color: white;
+}
+
+.dark .card {
+    background: #203247;
+    color: white;
+}
+
+.dark h2 {
+    color: #5dd4ce;
+}
+
+.dark h3 {
+    color: #e5c16b;
+}
+
+.dark tr:nth-child(even) {
+    background: #30465c;
+}
+
+.dark td {
+    border-color: #52677b;
+}
+
+.dark a {
+    color: #70dcd6;
+}
+
+/* تنسيق الموبايل */
+
+@media(max-width:600px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .image-box img {
+        height: 220px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- القائمة -->
+
+<nav>
+    <a href="#intro">المقدمة</a>
+    <a href="#topic">الموضوع</a>
+    <a href="#platforms">المنصات</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<!-- الواجهة الرئيسية -->
+
+<header class="hero">
+
+    <p class="small">INTERNET APPLICATIONS</p>
+
+    <h1>التجارة الإلكترونية</h1>
+
+    <p>عالم التسوق والبيع عبر الإنترنت</p>
+
+    <p>إعداد الطالبة: علياء عاطف محمد محمود</p>
+
+    <p>الرقم الجامعي: 2502342</p>
+
+    <p>المقرر: تطبيقات الإنترنت والمنصات الإلكترونية</p>
+
+    <button class="welcome-btn" onclick="welcome()">
+        رسالة ترحيب ❤️
+    </button>
+
+    <div id="message" class="welcome-message">
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- المقدمة -->
+
+    <section class="card" id="intro">
+
+        <h2>01 | المقدمة</h2>
+
+        <p>
+        أصبحت التجارة الإلكترونية من أهم مظاهر التطور
+        التكنولوجي في العصر الحديث، حيث ساعدت شبكة الإنترنت
+        على تغيير الطريقة التي يتم بها شراء وبيع المنتجات
+        والخدمات. وأصبح بإمكان الأفراد والشركات إجراء
+        المعاملات التجارية بسهولة دون الحاجة إلى زيارة
+        المتاجر التقليدية.
+        </p>
+
+    </section>
+
+    <!-- الموضوع -->
+
+    <section class="card" id="topic">
+
+        <h2>02 | مفهوم التجارة الإلكترونية</h2>
+
+        <p>
+        التجارة الإلكترونية هي عملية بيع وشراء المنتجات
+        والخدمات باستخدام الإنترنت والمنصات الرقمية.
+        وتشمل عرض المنتجات واستقبال الطلبات وإتمام عمليات
+        الدفع الإلكتروني وتوصيل المنتجات إلى العملاء.
+        </p>
+
+        <h3>أنواع التجارة الإلكترونية</h3>
+
+        <ul>
+            <li><strong>B2C:</strong> البيع من الشركات إلى المستهلكين.</li>
+            <li><strong>B2B:</strong> المعاملات التجارية بين الشركات.</li>
+            <li><strong>C2C:</strong> البيع والشراء بين الأفراد.</li>
+            <li><strong>C2B:</strong> تقديم الأفراد خدماتهم للشركات.</li>
+        </ul>
+
+        <h3>أهمية التجارة الإلكترونية</h3>
+
+        <p>
+        تساعد التجارة الإلكترونية على توفير الوقت والجهد،
+        وتسمح للعملاء بالتسوق في أي وقت ومن أي مكان.
+        كما تساعد الشركات على الوصول إلى عدد أكبر من العملاء
+        وزيادة فرص البيع وتقليل بعض تكاليف التشغيل.
+        </p>
+
+        <h3>مميزات التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>سهولة الاستخدام.</li>
+            <li>توفير الوقت والجهد.</li>
+            <li>تنوع المنتجات.</li>
+            <li>مقارنة الأسعار بسهولة.</li>
+            <li>الوصول إلى الأسواق العالمية.</li>
+        </ul>
+
+        <h3>عيوب التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>مخاطر الاحتيال الإلكتروني.</li>
+            <li>تأخر الشحن أحيانًا.</li>
+            <li>مشكلات الدفع الإلكتروني.</li>
+            <li>عدم فحص المنتج قبل الشراء.</li>
+        </ul>
+
+    </section>
+
+    <!-- المنصات والصورة -->
+
+    <section class="card" id="platforms">
+
+        <h2>03 | منصات التجارة الإلكترونية</h2>
+
+        <p>
+        توجد العديد من المنصات التي تساعد على ممارسة
+        التجارة الإلكترونية، مثل أمازون وإيباي وشوبيفاي.
+        وتوفر هذه المنصات خدمات عرض المنتجات وإدارة الطلبات
+        والتواصل مع العملاء.
+        </p>
+
+        <div class="image-box">
+
+            <img
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
+            alt="صورة توضح التسوق والتجارة الإلكترونية">
+
+        </div>
+
+    </section>
+
+    <!-- الجدول -->
+
+    <section class="card">
+
+        <h2>04 | مقارنة بين المنصات</h2>
+
+        <div class="table-box">
+
+            <table>
+
+                <tr>
+                    <th>اسم المنصة</th>
+                    <th>الغرض الأساسي</th>
+                    <th>نوع التجارة</th>
+                </tr>
+
+                <tr>
+                    <td>أمازون</td>
+                    <td>التسوق عبر الإنترنت</td>
+                    <td>B2C</td>
+                </tr>
+
+                <tr>
+                    <td>إيباي</td>
+                    <td>بيع وشراء المنتجات</td>
+                    <td>C2C</td>
+                </tr>
+
+                <tr>
+                    <td>شوبيفاي</td>
+                    <td>إنشاء المتاجر الإلكترونية</td>
+                    <td>B2C</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- الخاتمة -->
+
+    <section class="card">
+
+        <h2>05 | الخاتمة</h2>
+
+        <p>
+        في الختام، أصبحت التجارة الإلكترونية جزءًا مهمًا
+        من الحياة اليومية، حيث ساهمت في تسهيل عمليات البيع
+        والشراء وتوفير فرص جديدة للأفراد والشركات.
+        ومع استمرار التطور التكنولوجي، من المتوقع أن
+        تزداد أهمية التجارة الإلكترونية في المستقبل.
+        </p>
+
+    </section>
+
+    <!-- المراجع -->
+
+    <section class="card" id="references">
+
+        <h2>06 | المراجع</h2>
+
+        <ul>
+
+            <li>
+                <a href="https://www.amazon.com" target="_blank">
+                    موقع أمازون
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.ebay.com" target="_blank">
+                    موقع إيباي
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.shopify.com" target="_blank">
+                    موقع شوبيفاي
+                </a>
+            </li>
+
+        </ul>
+
+    </section>
+
+</div>
+
+<!-- الأزرار -->
+
+<div class="actions">
+
+    <button onclick="changeMode()">
+        تغيير لون الخلفية
+    </button>
+
+    <button onclick="goTop()">
+        العودة إلى الأعلى ↑
+    </button>
+
+</div>
+
+<footer>
+
+    <p>التجارة الإلكترونية</p>
+
+    <p>تم إعداد البحث باستخدام HTML و CSS و JavaScript</p>
+
+    <p>2026</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script>
+
+// إظهار رسالة الترحيب
+function welcome() {
+
+    let message = document.getElementById("message");
+
+    message.style.display = "block";
+
+    message.innerHTML =
+    "❤️ أهلاً وسهلاً بكم في بحث التجارة الإلكترونية، نتمنى لكم قراءة ممتعة ❤️";
+
+}
+
+// تغيير لون الخلفية
+function changeMode() {
+
+    document.body.classList.toggle("dark");
+
+}
+
+// العودة إلى أعلى الصفحة
+function goTop() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>التجارة الإلكترونية</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf2f5;
+    color: #263746;
+    line-height: 1.9;
+    transition: 0.4s;
+}
+
+/* القائمة العلوية */
+
+nav {
+    background: #10283f;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e5b95c;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    background: linear-gradient(135deg, #10283f, #087f83);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+}
+
+.hero .small {
+    color: #e5b95c;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.hero p {
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.welcome-btn {
+    background: #e5b95c;
+    color: #10283f;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* مربع رسالة الترحيب */
+
+.welcome-message {
+    display: none;
+    background: #e5b95c;
+    color: #10283f;
+    padding: 15px;
+    margin: 20px auto 0;
+    max-width: 500px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* محتوى الصفحة */
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(16,40,63,0.08);
+    border-top: 4px solid #087f83;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #087f83;
+    font-size: 24px;
+    border-bottom: 2px solid #e5b95c;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #10283f;
+}
+
+p {
+    text-align: justify;
+}
+
+ul {
+    padding-right: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* الصورة */
+
+.image-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* الجدول */
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th {
+    background: #10283f;
+    color: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #dce3e9;
+}
+
+tr:nth-child(even) {
+    background: #eaf4f4;
+}
+
+/* الروابط */
+
+a {
+    color: #087f83;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #bd8d2c;
+}
+
+/* الأزرار الإضافية */
+
+.actions {
+    text-align: center;
+    margin: 30px;
+}
+
+.actions button {
+    background: #087f83;
+    color: white;
+    margin: 5px;
+}
+
+/* نهاية الصفحة */
+
+footer {
+    background: #10283f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* الوضع الداكن */
+
+.dark {
+    background: #111d2a;
+    color: white;
+}
+
+.dark .card {
+    background: #203247;
+    color: white;
+}
+
+.dark h2 {
+    color: #5dd4ce;
+}
+
+.dark h3 {
+    color: #e5c16b;
+}
+
+.dark tr:nth-child(even) {
+    background: #30465c;
+}
+
+.dark td {
+    border-color: #52677b;
+}
+
+.dark a {
+    color: #70dcd6;
+}
+
+/* تنسيق الموبايل */
+
+@media(max-width:600px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .image-box img {
+        height: 220px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- القائمة -->
+
+<nav>
+    <a href="#intro">المقدمة</a>
+    <a href="#topic">الموضوع</a>
+    <a href="#platforms">المنصات</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<!-- الواجهة الرئيسية -->
+
+<header class="hero">
+
+    <p class="small">INTERNET APPLICATIONS</p>
+
+    <h1>التجارة الإلكترونية</h1>
+
+    <p>عالم التسوق والبيع عبر الإنترنت</p>
+
+    <p>إعداد الطالبة: علياء عاطف محمد محمود</p>
+
+    <p>الرقم الجامعي: 2502342</p>
+
+    <p>المقرر: تطبيقات الإنترنت والمنصات الإلكترونية</p>
+
+    <button class="welcome-btn" onclick="welcome()">
+        رسالة ترحيب ❤️
+    </button>
+
+    <div id="message" class="welcome-message">
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- المقدمة -->
+
+    <section class="card" id="intro">
+
+        <h2>01 | المقدمة</h2>
+
+        <p>
+        أصبحت التجارة الإلكترونية من أهم مظاهر التطور
+        التكنولوجي في العصر الحديث، حيث ساعدت شبكة الإنترنت
+        على تغيير الطريقة التي يتم بها شراء وبيع المنتجات
+        والخدمات. وأصبح بإمكان الأفراد والشركات إجراء
+        المعاملات التجارية بسهولة دون الحاجة إلى زيارة
+        المتاجر التقليدية.
+        </p>
+
+    </section>
+
+    <!-- الموضوع -->
+
+    <section class="card" id="topic">
+
+        <h2>02 | مفهوم التجارة الإلكترونية</h2>
+
+        <p>
+        التجارة الإلكترونية هي عملية بيع وشراء المنتجات
+        والخدمات باستخدام الإنترنت والمنصات الرقمية.
+        وتشمل عرض المنتجات واستقبال الطلبات وإتمام عمليات
+        الدفع الإلكتروني وتوصيل المنتجات إلى العملاء.
+        </p>
+
+        <h3>أنواع التجارة الإلكترونية</h3>
+
+        <ul>
+            <li><strong>B2C:</strong> البيع من الشركات إلى المستهلكين.</li>
+            <li><strong>B2B:</strong> المعاملات التجارية بين الشركات.</li>
+            <li><strong>C2C:</strong> البيع والشراء بين الأفراد.</li>
+            <li><strong>C2B:</strong> تقديم الأفراد خدماتهم للشركات.</li>
+        </ul>
+
+        <h3>أهمية التجارة الإلكترونية</h3>
+
+        <p>
+        تساعد التجارة الإلكترونية على توفير الوقت والجهد،
+        وتسمح للعملاء بالتسوق في أي وقت ومن أي مكان.
+        كما تساعد الشركات على الوصول إلى عدد أكبر من العملاء
+        وزيادة فرص البيع وتقليل بعض تكاليف التشغيل.
+        </p>
+
+        <h3>مميزات التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>سهولة الاستخدام.</li>
+            <li>توفير الوقت والجهد.</li>
+            <li>تنوع المنتجات.</li>
+            <li>مقارنة الأسعار بسهولة.</li>
+            <li>الوصول إلى الأسواق العالمية.</li>
+        </ul>
+
+        <h3>عيوب التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>مخاطر الاحتيال الإلكتروني.</li>
+            <li>تأخر الشحن أحيانًا.</li>
+            <li>مشكلات الدفع الإلكتروني.</li>
+            <li>عدم فحص المنتج قبل الشراء.</li>
+        </ul>
+
+    </section>
+
+    <!-- المنصات والصورة -->
+
+    <section class="card" id="platforms">
+
+        <h2>03 | منصات التجارة الإلكترونية</h2>
+
+        <p>
+        توجد العديد من المنصات التي تساعد على ممارسة
+        التجارة الإلكترونية، مثل أمازون وإيباي وشوبيفاي.
+        وتوفر هذه المنصات خدمات عرض المنتجات وإدارة الطلبات
+        والتواصل مع العملاء.
+        </p>
+
+        <div class="image-box">
+
+            <img
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
+            alt="صورة توضح التسوق والتجارة الإلكترونية">
+
+        </div>
+
+    </section>
+
+    <!-- الجدول -->
+
+    <section class="card">
+
+        <h2>04 | مقارنة بين المنصات</h2>
+
+        <div class="table-box">
+
+            <table>
+
+                <tr>
+                    <th>اسم المنصة</th>
+                    <th>الغرض الأساسي</th>
+                    <th>نوع التجارة</th>
+                </tr>
+
+                <tr>
+                    <td>أمازون</td>
+                    <td>التسوق عبر الإنترنت</td>
+                    <td>B2C</td>
+                </tr>
+
+                <tr>
+                    <td>إيباي</td>
+                    <td>بيع وشراء المنتجات</td>
+                    <td>C2C</td>
+                </tr>
+
+                <tr>
+                    <td>شوبيفاي</td>
+                    <td>إنشاء المتاجر الإلكترونية</td>
+                    <td>B2C</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- الخاتمة -->
+
+    <section class="card">
+
+        <h2>05 | الخاتمة</h2>
+
+        <p>
+        في الختام، أصبحت التجارة الإلكترونية جزءًا مهمًا
+        من الحياة اليومية، حيث ساهمت في تسهيل عمليات البيع
+        والشراء وتوفير فرص جديدة للأفراد والشركات.
+        ومع استمرار التطور التكنولوجي، من المتوقع أن
+        تزداد أهمية التجارة الإلكترونية في المستقبل.
+        </p>
+
+    </section>
+
+    <!-- المراجع -->
+
+    <section class="card" id="references">
+
+        <h2>06 | المراجع</h2>
+
+        <ul>
+
+            <li>
+                <a href="https://www.amazon.com" target="_blank">
+                    موقع أمازون
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.ebay.com" target="_blank">
+                    موقع إيباي
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.shopify.com" target="_blank">
+                    موقع شوبيفاي
+                </a>
+            </li>
+
+        </ul>
+
+    </section>
+
+</div>
+
+<!-- الأزرار -->
+
+<div class="actions">
+
+    <button onclick="changeMode()">
+        تغيير لون الخلفية
+    </button>
+
+    <button onclick="goTop()">
+        العودة إلى الأعلى ↑
+    </button>
+
+</div>
+
+<footer>
+
+    <p>التجارة الإلكترونية</p>
+
+    <p>تم إعداد البحث باستخدام HTML و CSS و JavaScript</p>
+
+    <p>2026</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script>
+
+// إظهار رسالة الترحيب
+function welcome() {
+
+    let message = document.getElementById("message");
+
+    message.style.display = "block";
+
+    message.innerHTML =
+    "❤️ أهلاً وسهلاً بكم في بحث التجارة الإلكترونية، نتمنى لكم قراءة ممتعة ❤️";
+
+}
+
+// تغيير لون الخلفية
+function changeMode() {
+
+    document.body.classList.toggle("dark");
+
+}
+
+// العودة إلى أعلى الصفحة
+function goTop() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>التجارة الإلكترونية</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf2f5;
+    color: #263746;
+    line-height: 1.9;
+    transition: 0.4s;
+}
+
+/* القائمة العلوية */
+
+nav {
+    background: #10283f;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e5b95c;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    background: linear-gradient(135deg, #10283f, #087f83);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+}
+
+.hero .small {
+    color: #e5b95c;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.hero p {
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.welcome-btn {
+    background: #e5b95c;
+    color: #10283f;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* مربع رسالة الترحيب */
+
+.welcome-message {
+    display: none;
+    background: #e5b95c;
+    color: #10283f;
+    padding: 15px;
+    margin: 20px auto 0;
+    max-width: 500px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* محتوى الصفحة */
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(16,40,63,0.08);
+    border-top: 4px solid #087f83;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #087f83;
+    font-size: 24px;
+    border-bottom: 2px solid #e5b95c;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #10283f;
+}
+
+p {
+    text-align: justify;
+}
+
+ul {
+    padding-right: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* الصورة */
+
+.image-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* الجدول */
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th {
+    background: #10283f;
+    color: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #dce3e9;
+}
+
+tr:nth-child(even) {
+    background: #eaf4f4;
+}
+
+/* الروابط */
+
+a {
+    color: #087f83;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #bd8d2c;
+}
+
+/* الأزرار الإضافية */
+
+.actions {
+    text-align: center;
+    margin: 30px;
+}
+
+.actions button {
+    background: #087f83;
+    color: white;
+    margin: 5px;
+}
+
+/* نهاية الصفحة */
+
+footer {
+    background: #10283f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* الوضع الداكن */
+
+.dark {
+    background: #111d2a;
+    color: white;
+}
+
+.dark .card {
+    background: #203247;
+    color: white;
+}
+
+.dark h2 {
+    color: #5dd4ce;
+}
+
+.dark h3 {
+    color: #e5c16b;
+}
+
+.dark tr:nth-child(even) {
+    background: #30465c;
+}
+
+.dark td {
+    border-color: #52677b;
+}
+
+.dark a {
+    color: #70dcd6;
+}
+
+/* تنسيق الموبايل */
+
+@media(max-width:600px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .image-box img {
+        height: 220px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- القائمة -->
+
+<nav>
+    <a href="#intro">المقدمة</a>
+    <a href="#topic">الموضوع</a>
+    <a href="#platforms">المنصات</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<!-- الواجهة الرئيسية -->
+
+<header class="hero">
+
+    <p class="small">INTERNET APPLICATIONS</p>
+
+    <h1>التجارة الإلكترونية</h1>
+
+    <p>عالم التسوق والبيع عبر الإنترنت</p>
+
+    <p>إعداد الطالبة: علياء عاطف محمد محمود</p>
+
+    <p>الرقم الجامعي: 2502342</p>
+
+    <p>المقرر: تطبيقات الإنترنت والمنصات الإلكترونية</p>
+
+    <button class="welcome-btn" onclick="welcome()">
+        رسالة ترحيب ❤️
+    </button>
+
+    <div id="message" class="welcome-message">
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- المقدمة -->
+
+    <section class="card" id="intro">
+
+        <h2>01 | المقدمة</h2>
+
+        <p>
+        أصبحت التجارة الإلكترونية من أهم مظاهر التطور
+        التكنولوجي في العصر الحديث، حيث ساعدت شبكة الإنترنت
+        على تغيير الطريقة التي يتم بها شراء وبيع المنتجات
+        والخدمات. وأصبح بإمكان الأفراد والشركات إجراء
+        المعاملات التجارية بسهولة دون الحاجة إلى زيارة
+        المتاجر التقليدية.
+        </p>
+
+    </section>
+
+    <!-- الموضوع -->
+
+    <section class="card" id="topic">
+
+        <h2>02 | مفهوم التجارة الإلكترونية</h2>
+
+        <p>
+        التجارة الإلكترونية هي عملية بيع وشراء المنتجات
+        والخدمات باستخدام الإنترنت والمنصات الرقمية.
+        وتشمل عرض المنتجات واستقبال الطلبات وإتمام عمليات
+        الدفع الإلكتروني وتوصيل المنتجات إلى العملاء.
+        </p>
+
+        <h3>أنواع التجارة الإلكترونية</h3>
+
+        <ul>
+            <li><strong>B2C:</strong> البيع من الشركات إلى المستهلكين.</li>
+            <li><strong>B2B:</strong> المعاملات التجارية بين الشركات.</li>
+            <li><strong>C2C:</strong> البيع والشراء بين الأفراد.</li>
+            <li><strong>C2B:</strong> تقديم الأفراد خدماتهم للشركات.</li>
+        </ul>
+
+        <h3>أهمية التجارة الإلكترونية</h3>
+
+        <p>
+        تساعد التجارة الإلكترونية على توفير الوقت والجهد،
+        وتسمح للعملاء بالتسوق في أي وقت ومن أي مكان.
+        كما تساعد الشركات على الوصول إلى عدد أكبر من العملاء
+        وزيادة فرص البيع وتقليل بعض تكاليف التشغيل.
+        </p>
+
+        <h3>مميزات التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>سهولة الاستخدام.</li>
+            <li>توفير الوقت والجهد.</li>
+            <li>تنوع المنتجات.</li>
+            <li>مقارنة الأسعار بسهولة.</li>
+            <li>الوصول إلى الأسواق العالمية.</li>
+        </ul>
+
+        <h3>عيوب التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>مخاطر الاحتيال الإلكتروني.</li>
+            <li>تأخر الشحن أحيانًا.</li>
+            <li>مشكلات الدفع الإلكتروني.</li>
+            <li>عدم فحص المنتج قبل الشراء.</li>
+        </ul>
+
+    </section>
+
+    <!-- المنصات والصورة -->
+
+    <section class="card" id="platforms">
+
+        <h2>03 | منصات التجارة الإلكترونية</h2>
+
+        <p>
+        توجد العديد من المنصات التي تساعد على ممارسة
+        التجارة الإلكترونية، مثل أمازون وإيباي وشوبيفاي.
+        وتوفر هذه المنصات خدمات عرض المنتجات وإدارة الطلبات
+        والتواصل مع العملاء.
+        </p>
+
+        <div class="image-box">
+
+            <img
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
+            alt="صورة توضح التسوق والتجارة الإلكترونية">
+
+        </div>
+
+    </section>
+
+    <!-- الجدول -->
+
+    <section class="card">
+
+        <h2>04 | مقارنة بين المنصات</h2>
+
+        <div class="table-box">
+
+            <table>
+
+                <tr>
+                    <th>اسم المنصة</th>
+                    <th>الغرض الأساسي</th>
+                    <th>نوع التجارة</th>
+                </tr>
+
+                <tr>
+                    <td>أمازون</td>
+                    <td>التسوق عبر الإنترنت</td>
+                    <td>B2C</td>
+                </tr>
+
+                <tr>
+                    <td>إيباي</td>
+                    <td>بيع وشراء المنتجات</td>
+                    <td>C2C</td>
+                </tr>
+
+                <tr>
+                    <td>شوبيفاي</td>
+                    <td>إنشاء المتاجر الإلكترونية</td>
+                    <td>B2C</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- الخاتمة -->
+
+    <section class="card">
+
+        <h2>05 | الخاتمة</h2>
+
+        <p>
+        في الختام، أصبحت التجارة الإلكترونية جزءًا مهمًا
+        من الحياة اليومية، حيث ساهمت في تسهيل عمليات البيع
+        والشراء وتوفير فرص جديدة للأفراد والشركات.
+        ومع استمرار التطور التكنولوجي، من المتوقع أن
+        تزداد أهمية التجارة الإلكترونية في المستقبل.
+        </p>
+
+    </section>
+
+    <!-- المراجع -->
+
+    <section class="card" id="references">
+
+        <h2>06 | المراجع</h2>
+
+        <ul>
+
+            <li>
+                <a href="https://www.amazon.com" target="_blank">
+                    موقع أمازون
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.ebay.com" target="_blank">
+                    موقع إيباي
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.shopify.com" target="_blank">
+                    موقع شوبيفاي
+                </a>
+            </li>
+
+        </ul>
+
+    </section>
+
+</div>
+
+<!-- الأزرار -->
+
+<div class="actions">
+
+    <button onclick="changeMode()">
+        تغيير لون الخلفية
+    </button>
+
+    <button onclick="goTop()">
+        العودة إلى الأعلى ↑
+    </button>
+
+</div>
+
+<footer>
+
+    <p>التجارة الإلكترونية</p>
+
+    <p>تم إعداد البحث باستخدام HTML و CSS و JavaScript</p>
+
+    <p>2026</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script>
+
+// إظهار رسالة الترحيب
+function welcome() {
+
+    let message = document.getElementById("message");
+
+    message.style.display = "block";
+
+    message.innerHTML =
+    "❤️ أهلاً وسهلاً بكم في بحث التجارة الإلكترونية، نتمنى لكم قراءة ممتعة ❤️";
+
+}
+
+// تغيير لون الخلفية
+function changeMode() {
+
+    document.body.classList.toggle("dark");
+
+}
+
+// العودة إلى أعلى الصفحة
+function goTop() {
+
+    window.scrollTo({
+        top: 0,<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>التجارة الإلكترونية</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf2f5;
+    color: #263746;
+    line-height: 1.9;
+    transition: 0.4s;
+}
+
+/* القائمة العلوية */
+
+nav {
+    background: #10283f;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e5b95c;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    background: linear-gradient(135deg, #10283f, #087f83);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+}
+
+.hero .small {
+    color: #e5b95c;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.hero p {
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.welcome-btn {
+    background: #e5b95c;
+    color: #10283f;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* مربع رسالة الترحيب */
+
+.welcome-message {
+    display: none;
+    background: #e5b95c;
+    color: #10283f;
+    padding: 15px;
+    margin: 20px auto 0;
+    max-width: 500px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* محتوى الصفحة */
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(16,40,63,0.08);
+    border-top: 4px solid #087f83;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #087f83;
+    font-size: 24px;
+    border-bottom: 2px solid #e5b95c;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #10283f;
+}
+
+p {
+    text-align: justify;
+}
+
+ul {
+    padding-right: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* الصورة */
+
+.image-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* الجدول */
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th {
+    background: #10283f;
+    color: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #dce3e9;
+}
+
+tr:nth-child(even) {
+    background: #eaf4f4;
+}
+
+/* الروابط */
+
+a {
+    color: #087f83;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #bd8d2c;
+}
+
+/* الأزرار الإضافية */
+
+.actions {
+    text-align: center;
+    margin: 30px;
+}
+
+.actions button {
+    background: #087f83;
+    color: white;
+    margin: 5px;
+}
+
+/* نهاية الصفحة */
+
+footer {
+    background: #10283f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* الوضع الداكن */
+
+.dark {
+    background: #111d2a;
+    color: white;
+}
+
+.dark .card {
+    background: #203247;
+    color: white;
+}
+
+.dark h2 {
+    color: #5dd4ce;
+}
+
+.dark h3 {
+    color: #e5c16b;
+}
+
+.dark tr:nth-child(even) {
+    background: #30465c;
+}
+
+.dark td {
+    border-color: #52677b;
+}
+
+.dark a {
+    color: #70dcd6;
+}
+
+/* تنسيق الموبايل */
+
+@media(max-width:600px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .image-box img {
+        height: 220px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- القائمة -->
+
+<nav>
+    <a href="#intro">المقدمة</a>
+    <a href="#topic">الموضوع</a>
+    <a href="#platforms">المنصات</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<!-- الواجهة الرئيسية -->
+
+<header class="hero">
+
+    <p class="small">INTERNET APPLICATIONS</p>
+
+    <h1>التجارة الإلكترونية</h1>
+
+    <p>عالم التسوق والبيع عبر الإنترنت</p>
+
+    <p>إعداد الطالبة: علياء عاطف محمد محمود</p>
+
+    <p>الرقم الجامعي: 2502342</p>
+
+    <p>المقرر: تطبيقات الإنترنت والمنصات الإلكترونية</p>
+
+    <button class="welcome-btn" onclick="welcome()">
+        رسالة ترحيب ❤️
+    </button>
+
+    <div id="message" class="welcome-message">
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- المقدمة -->
+
+    <section class="card" id="intro">
+
+        <h2>01 | المقدمة</h2>
+
+        <p>
+        أصبحت التجارة الإلكترونية من أهم مظاهر التطور
+        التكنولوجي في العصر الحديث، حيث ساعدت شبكة الإنترنت
+        على تغيير الطريقة التي يتم بها شراء وبيع المنتجات
+        والخدمات. وأصبح بإمكان الأفراد والشركات إجراء
+        المعاملات التجارية بسهولة دون الحاجة إلى زيارة
+        المتاجر التقليدية.
+        </p>
+
+    </section>
+
+    <!-- الموضوع -->
+
+    <section class="card" id="topic">
+
+        <h2>02 | مفهوم التجارة الإلكترونية</h2>
+
+        <p>
+        التجارة الإلكترونية هي عملية بيع وشراء المنتجات
+        والخدمات باستخدام الإنترنت والمنصات الرقمية.
+        وتشمل عرض المنتجات واستقبال الطلبات وإتمام عمليات
+        الدفع الإلكتروني وتوصيل المنتجات إلى العملاء.
+        </p>
+
+        <h3>أنواع التجارة الإلكترونية</h3>
+
+        <ul>
+            <li><strong>B2C:</strong> البيع من الشركات إلى المستهلكين.</li>
+            <li><strong>B2B:</strong> المعاملات التجارية بين الشركات.</li>
+            <li><strong>C2C:</strong> البيع والشراء بين الأفراد.</li>
+            <li><strong>C2B:</strong> تقديم الأفراد خدماتهم للشركات.</li>
+        </ul>
+
+        <h3>أهمية التجارة الإلكترونية</h3>
+
+        <p>
+        تساعد التجارة الإلكترونية على توفير الوقت والجهد،
+        وتسمح للعملاء بالتسوق في أي وقت ومن أي مكان.
+        كما تساعد الشركات على الوصول إلى عدد أكبر من العملاء
+        وزيادة فرص البيع وتقليل بعض تكاليف التشغيل.
+        </p>
+
+        <h3>مميزات التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>سهولة الاستخدام.</li>
+            <li>توفير الوقت والجهد.</li>
+            <li>تنوع المنتجات.</li>
+            <li>مقارنة الأسعار بسهولة.</li>
+            <li>الوصول إلى الأسواق العالمية.</li>
+        </ul>
+
+        <h3>عيوب التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>مخاطر الاحتيال الإلكتروني.</li>
+            <li>تأخر الشحن أحيانًا.</li>
+            <li>مشكلات الدفع الإلكتروني.</li>
+            <li>عدم فحص المنتج قبل الشراء.</li>
+        </ul>
+
+    </section>
+
+    <!-- المنصات والصورة -->
+
+    <section class="card" id="platforms">
+
+        <h2>03 | منصات التجارة الإلكترونية</h2>
+
+        <p>
+        توجد العديد من المنصات التي تساعد على ممارسة
+        التجارة الإلكترونية، مثل أمازون وإيباي وشوبيفاي.
+        وتوفر هذه المنصات خدمات عرض المنتجات وإدارة الطلبات
+        والتواصل مع العملاء.
+        </p>
+
+        <div class="image-box">
+
+            <img
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
+            alt="صورة توضح التسوق والتجارة الإلكترونية">
+
+        </div>
+
+    </section>
+
+    <!-- الجدول -->
+
+    <section class="card">
+
+        <h2>04 | مقارنة بين المنصات</h2>
+
+        <div class="table-box">
+
+            <table>
+
+                <tr>
+                    <th>اسم المنصة</th>
+                    <th>الغرض الأساسي</th>
+                    <th>نوع التجارة</th>
+                </tr>
+
+                <tr>
+                    <td>أمازون</td>
+                    <td>التسوق عبر الإنترنت</td>
+                    <td>B2C</td>
+                </tr>
+
+                <tr>
+                    <td>إيباي</td>
+                    <td>بيع وشراء المنتجات</td>
+                    <td>C2C</td>
+                </tr>
+
+                <tr>
+                    <td>شوبيفاي</td>
+                    <td>إنشاء المتاجر الإلكترونية</td>
+                    <td>B2C</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- الخاتمة -->
+
+    <section class="card">
+
+        <h2>05 | الخاتمة</h2>
+
+        <p>
+        في الختام، أصبحت التجارة الإلكترونية جزءًا مهمًا
+        من الحياة اليومية، حيث ساهمت في تسهيل عمليات البيع
+        والشراء وتوفير فرص جديدة للأفراد والشركات.
+        ومع استمرار التطور التكنولوجي، من المتوقع أن
+        تزداد أهمية التجارة الإلكترونية في المستقبل.
+        </p>
+
+    </section>
+
+    <!-- المراجع -->
+
+    <section class="card" id="references">
+
+        <h2>06 | المراجع</h2>
+
+        <ul>
+
+            <li>
+                <a href="https://www.amazon.com" target="_blank">
+                    موقع أمازون
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.ebay.com" target="_blank">
+                    موقع إيباي
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.shopify.com" target="_blank">
+                    موقع شوبيفاي
+                </a>
+            </li>
+
+        </ul>
+
+    </section>
+
+</div>
+
+<!-- الأزرار -->
+
+<div class="actions">
+
+    <button onclick="changeMode()">
+        تغيير لون الخلفية
+    </button>
+
+    <button onclick="goTop()">
+        العودة إلى الأعلى ↑
+    </button>
+
+</div>
+
+<footer>
+
+    <p>التجارة الإلكترونية</p>
+
+    <p>تم إعداد البحث باستخدام HTML و CSS و JavaScript</p>
+
+    <p>2026</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script>
+
+// إظهار رسالة الترحيب
+function welcome() {
+
+    let message = document.getElementById("message");
+
+    message.style.display = "block";
+
+    message.innerHTML =
+    "❤️ أهلاً وسهلاً بكم في بحث التجارة الإلكترونية، نتمنى لكم قراءة ممتعة ❤️";
+
+}
+
+// تغيير لون الخلفية
+function changeMode() {
+
+    document.body.classList.toggle("dark");
+
+}
+
+// العودة إلى أعلى الصفحة
+function goTop() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>التجارة الإلكترونية</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf2f5;
+    color: #263746;
+    line-height: 1.9;
+    transition: 0.4s;
+}
+
+/* القائمة العلوية */
+
+nav {
+    background: #10283f;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e5b95c;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    background: linear-gradient(135deg, #10283f, #087f83);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+}
+
+.hero .small {
+    color: #e5b95c;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.hero p {
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.welcome-btn {
+    background: #e5b95c;
+    color: #10283f;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* مربع رسالة الترحيب */
+
+.welcome-message {
+    display: none;
+    background: #e5b95c;
+    color: #10283f;
+    padding: 15px;
+    margin: 20px auto 0;
+    max-width: 500px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* محتوى الصفحة */
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(16,40,63,0.08);
+    border-top: 4px solid #087f83;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #087f83;
+    font-size: 24px;
+    border-bottom: 2px solid #e5b95c;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #10283f;
+}
+
+p {
+    text-align: justify;
+}
+
+ul {
+    padding-right: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* الصورة */
+
+.image-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* الجدول */
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th {
+    background: #10283f;
+    color: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #dce3e9;
+}
+
+tr:nth-child(even) {
+    background: #eaf4f4;
+}
+
+/* الروابط */
+
+a {
+    color: #087f83;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #bd8d2c;
+}
+
+/* الأزرار الإضافية */
+
+.actions {
+    text-align: center;
+    margin: 30px;
+}
+
+.actions button {
+    background: #087f83;
+    color: white;
+    margin: 5px;
+}
+
+/* نهاية الصفحة */
+
+footer {
+    background: #10283f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* الوضع الداكن */
+
+.dark {
+    background: #111d2a;
+    color: white;
+}
+
+.dark .card {
+    background: #203247;
+    color: white;
+}
+
+.dark h2 {
+    color: #5dd4ce;
+}
+
+.dark h3 {
+    color: #e5c16b;
+}
+
+.dark tr:nth-child(even) {
+    background: #30465c;
+}
+
+.dark td {
+    border-color: #52677b;
+}
+
+.dark a {
+    color: #70dcd6;
+}
+
+/* تنسيق الموبايل */
+
+@media(max-width:600px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .image-box img {
+        height: 220px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- القائمة -->
+
+<nav>
+    <a href="#intro">المقدمة</a>
+    <a href="#topic">الموضوع</a>
+    <a href="#platforms">المنصات</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<!-- الواجهة الرئيسية -->
+
+<header class="hero">
+
+    <p class="small">INTERNET APPLICATIONS</p>
+
+    <h1>التجارة الإلكترونية</h1>
+
+    <p>عالم التسوق والبيع عبر الإنترنت</p>
+
+    <p>إعداد الطالبة: علياء عاطف محمد محمود</p>
+
+    <p>الرقم الجامعي: 2502342</p>
+
+    <p>المقرر: تطبيقات الإنترنت والمنصات الإلكترونية</p>
+
+    <button class="welcome-btn" onclick="welcome()">
+        رسالة ترحيب ❤️
+    </button>
+
+    <div id="message" class="welcome-message">
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- المقدمة -->
+
+    <section class="card" id="intro">
+
+        <h2>01 | المقدمة</h2>
+
+        <p>
+        أصبحت التجارة الإلكترونية من أهم مظاهر التطور
+        التكنولوجي في العصر الحديث، حيث ساعدت شبكة الإنترنت
+        على تغيير الطريقة التي يتم بها شراء وبيع المنتجات
+        والخدمات. وأصبح بإمكان الأفراد والشركات إجراء
+        المعاملات التجارية بسهولة دون الحاجة إلى زيارة
+        المتاجر التقليدية.
+        </p>
+
+    </section>
+
+    <!-- الموضوع -->
+
+    <section class="card" id="topic">
+
+        <h2>02 | مفهوم التجارة الإلكترونية</h2>
+
+        <p>
+        التجارة الإلكترونية هي عملية بيع وشراء المنتجات
+        والخدمات باستخدام الإنترنت والمنصات الرقمية.
+        وتشمل عرض المنتجات واستقبال الطلبات وإتمام عمليات
+        الدفع الإلكتروني وتوصيل المنتجات إلى العملاء.
+        </p>
+
+        <h3>أنواع التجارة الإلكترونية</h3>
+
+        <ul>
+            <li><strong>B2C:</strong> البيع من الشركات إلى المستهلكين.</li>
+            <li><strong>B2B:</strong> المعاملات التجارية بين الشركات.</li>
+            <li><strong>C2C:</strong> البيع والشراء بين الأفراد.</li>
+            <li><strong>C2B:</strong> تقديم الأفراد خدماتهم للشركات.</li>
+        </ul>
+
+        <h3>أهمية التجارة الإلكترونية</h3>
+
+        <p>
+        تساعد التجارة الإلكترونية على توفير الوقت والجهد،
+        وتسمح للعملاء بالتسوق في أي وقت ومن أي مكان.
+        كما تساعد الشركات على الوصول إلى عدد أكبر من العملاء
+        وزيادة فرص البيع وتقليل بعض تكاليف التشغيل.
+        </p>
+
+        <h3>مميزات التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>سهولة الاستخدام.</li>
+            <li>توفير الوقت والجهد.</li>
+            <li>تنوع المنتجات.</li>
+            <li>مقارنة الأسعار بسهولة.</li>
+            <li>الوصول إلى الأسواق العالمية.</li>
+        </ul>
+
+        <h3>عيوب التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>مخاطر الاحتيال الإلكتروني.</li>
+            <li>تأخر الشحن أحيانًا.</li>
+            <li>مشكلات الدفع الإلكتروني.</li>
+            <li>عدم فحص المنتج قبل الشراء.</li>
+        </ul>
+
+    </section>
+
+    <!-- المنصات والصورة -->
+
+    <section class="card" id="platforms">
+
+        <h2>03 | منصات التجارة الإلكترونية</h2>
+
+        <p>
+        توجد العديد من المنصات التي تساعد على ممارسة
+        التجارة الإلكترونية، مثل أمازون وإيباي وشوبيفاي.
+        وتوفر هذه المنصات خدمات عرض المنتجات وإدارة الطلبات
+        والتواصل مع العملاء.
+        </p>
+
+        <div class="image-box">
+
+            <img
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
+            alt="صورة توضح التسوق والتجارة الإلكترونية">
+
+        </div>
+
+    </section>
+
+    <!-- الجدول -->
+
+    <section class="card">
+
+        <h2>04 | مقارنة بين المنصات</h2>
+
+        <div class="table-box">
+
+            <table>
+
+                <tr>
+                    <th>اسم المنصة</th>
+                    <th>الغرض الأساسي</th>
+                    <th>نوع التجارة</th>
+                </tr>
+
+                <tr>
+                    <td>أمازون</td>
+                    <td>التسوق عبر الإنترنت</td>
+                    <td>B2C</td>
+                </tr>
+
+                <tr>
+                    <td>إيباي</td>
+                    <td>بيع وشراء المنتجات</td>
+                    <td>C2C</td>
+                </tr>
+
+                <tr>
+                    <td>شوبيفاي</td>
+                    <td>إنشاء المتاجر الإلكترونية</td>
+                    <td>B2C</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- الخاتمة -->
+
+    <section class="card">
+
+        <h2>05 | الخاتمة</h2>
+
+        <p>
+        في الختام، أصبحت التجارة الإلكترونية جزءًا مهمًا
+        من الحياة اليومية، حيث ساهمت في تسهيل عمليات البيع
+        والشراء وتوفير فرص جديدة للأفراد والشركات.
+        ومع استمرار التطور التكنولوجي، من المتوقع أن
+        تزداد أهمية التجارة الإلكترونية في المستقبل.
+        </p>
+
+    </section>
+
+    <!-- المراجع -->
+
+    <section class="card" id="references">
+
+        <h2>06 | المراجع</h2>
+
+        <ul>
+
+            <li>
+                <a href="https://www.amazon.com" target="_blank">
+                    موقع أمازون
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.ebay.com" target="_blank">
+                    موقع إيباي
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.shopify.com" target="_blank">
+                    موقع شوبيفاي
+                </a>
+            </li>
+
+        </ul>
+
+    </section>
+
+</div>
+
+<!-- الأزرار -->
+
+<div class="actions">
+
+    <button onclick="changeMode()">
+        تغيير لون الخلفية
+    </button>
+
+    <button onclick="goTop()">
+        العودة إلى الأعلى ↑
+    </button>
+
+</div>
+
+<footer>
+
+    <p>التجارة الإلكترونية</p>
+
+    <p>تم إعداد البحث باستخدام HTML و CSS و JavaScript</p>
+
+    <p>2026</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script>
+
+// إظهار رسالة الترحيب
+function welcome() {
+
+    let message = document.getElementById("message");
+
+    message.style.display = "block";
+
+    message.innerHTML =
+    "❤️ أهلاً وسهلاً بكم في بحث التجارة الإلكترونية، نتمنى لكم قراءة ممتعة ❤️";
+
+}
+
+// تغيير لون الخلفية
+function changeMode() {
+
+    document.body.classList.toggle("dark");
+
+}
+
+// العودة إلى أعلى الصفحة
+function goTop() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>التجارة الإلكترونية</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf2f5;
+    color: #263746;
+    line-height: 1.9;
+    transition: 0.4s;
+}
+
+/* القائمة العلوية */
+
+nav {
+    background: #10283f;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e5b95c;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    background: linear-gradient(135deg, #10283f, #087f83);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+}
+
+.hero .small {
+    color: #e5b95c;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.hero p {
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.welcome-btn {
+    background: #e5b95c;
+    color: #10283f;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* مربع رسالة الترحيب */
+
+.welcome-message {
+    display: none;
+    background: #e5b95c;
+    color: #10283f;
+    padding: 15px;
+    margin: 20px auto 0;
+    max-width: 500px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* محتوى الصفحة */
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(16,40,63,0.08);
+    border-top: 4px solid #087f83;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #087f83;
+    font-size: 24px;
+    border-bottom: 2px solid #e5b95c;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #10283f;
+}
+
+p {
+    text-align: justify;
+}
+
+ul {
+    padding-right: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* الصورة */
+
+.image-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* الجدول */
+
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th {
+    background: #10283f;
+    color: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #dce3e9;
+}
+
+tr:nth-child(even) {
+    background: #eaf4f4;
+}
+
+/* الروابط */
+
+a {
+    color: #087f83;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #bd8d2c;
+}
+
+/* الأزرار الإضافية */
+
+.actions {
+    text-align: center;
+    margin: 30px;
+}
+
+.actions button {
+    background: #087f83;
+    color: white;
+    margin: 5px;
+}
+
+/* نهاية الصفحة */
+
+footer {
+    background: #10283f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* الوضع الداكن */
+
+.dark {
+    background: #111d2a;
+    color: white;
+}
+
+.dark .card {
+    background: #203247;
+    color: white;
+}
+
+.dark h2 {
+    color: #5dd4ce;
+}
+
+.dark h3 {
+    color: #e5c16b;
+}
+
+.dark tr:nth-child(even) {
+    background: #30465c;
+}
+
+.dark td {
+    border-color: #52677b;
+}
+
+.dark a {
+    color: #70dcd6;
+}
+
+/* تنسيق الموبايل */
+
+@media(max-width:600px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .image-box img {
+        height: 220px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- القائمة -->
+
+<nav>
+    <a href="#intro">المقدمة</a>
+    <a href="#topic">الموضوع</a>
+    <a href="#platforms">المنصات</a>
+    <a href="#references">المراجع</a>
+</nav>
+
+<!-- الواجهة الرئيسية -->
+
+<header class="hero">
+
+    <p class="small">INTERNET APPLICATIONS</p>
+
+    <h1>التجارة الإلكترونية</h1>
+
+    <p>عالم التسوق والبيع عبر الإنترنت</p>
+
+    <p>إعداد الطالبة:شيماءإبراهيم عبدالله العدل الصياد</p>
+
+    <p>الرقم الجامعي: 2502044</p>
+
+    <p>المقرر: تطبيقات الإنترنت والمنصات الإلكترونية</p>
+
+    <button class="welcome-btn" onclick="welcome()">
+        رسالة ترحيب ❤️
+    </button>
+
+    <div id="message" class="welcome-message">
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- المقدمة -->
+
+    <section class="card" id="intro">
+
+        <h2>01 | المقدمة</h2>
+
+        <p>
+        أصبحت التجارة الإلكترونية من أهم مظاهر التطور
+        التكنولوجي في العصر الحديث، حيث ساعدت شبكة الإنترنت
+        على تغيير الطريقة التي يتم بها شراء وبيع المنتجات
+        والخدمات. وأصبح بإمكان الأفراد والشركات إجراء
+        المعاملات التجارية بسهولة دون الحاجة إلى زيارة
+        المتاجر التقليدية.
+        </p>
+
+    </section>
+
+    <!-- الموضوع -->
+
+    <section class="card" id="topic">
+
+        <h2>02 | مفهوم التجارة الإلكترونية</h2>
+
+        <p>
+        التجارة الإلكترونية هي عملية بيع وشراء المنتجات
+        والخدمات باستخدام الإنترنت والمنصات الرقمية.
+        وتشمل عرض المنتجات واستقبال الطلبات وإتمام عمليات
+        الدفع الإلكتروني وتوصيل المنتجات إلى العملاء.
+        </p>
+
+        <h3>أنواع التجارة الإلكترونية</h3>
+
+        <ul>
+            <li><strong>B2C:</strong> البيع من الشركات إلى المستهلكين.</li>
+            <li><strong>B2B:</strong> المعاملات التجارية بين الشركات.</li>
+            <li><strong>C2C:</strong> البيع والشراء بين الأفراد.</li>
+            <li><strong>C2B:</strong> تقديم الأفراد خدماتهم للشركات.</li>
+        </ul>
+
+        <h3>أهمية التجارة الإلكترونية</h3>
+
+        <p>
+        تساعد التجارة الإلكترونية على توفير الوقت والجهد،
+        وتسمح للعملاء بالتسوق في أي وقت ومن أي مكان.
+        كما تساعد الشركات على الوصول إلى عدد أكبر من العملاء
+        وزيادة فرص البيع وتقليل بعض تكاليف التشغيل.
+        </p>
+
+        <h3>مميزات التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>سهولة الاستخدام.</li>
+            <li>توفير الوقت والجهد.</li>
+            <li>تنوع المنتجات.</li>
+            <li>مقارنة الأسعار بسهولة.</li>
+            <li>الوصول إلى الأسواق العالمية.</li>
+        </ul>
+
+        <h3>عيوب التجارة الإلكترونية</h3>
+
+        <ul>
+            <li>مخاطر الاحتيال الإلكتروني.</li>
+            <li>تأخر الشحن أحيانًا.</li>
+            <li>مشكلات الدفع الإلكتروني.</li>
+            <li>عدم فحص المنتج قبل الشراء.</li>
+        </ul>
+
+    </section>
+
+    <!-- المنصات والصورة -->
+
+    <section class="card" id="platforms">
+
+        <h2>03 | منصات التجارة الإلكترونية</h2>
+
+        <p>
+        توجد العديد من المنصات التي تساعد على ممارسة
+        التجارة الإلكترونية، مثل أمازون وإيباي وشوبيفاي.
+        وتوفر هذه المنصات خدمات عرض المنتجات وإدارة الطلبات
+        والتواصل مع العملاء.
+        </p>
+
+        <div class="image-box">
+
+            <img
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
+            alt="صورة توضح التسوق والتجارة الإلكترونية">
+
+        </div>
+
+    </section>
+
+    <!-- الجدول -->
+
+    <section class="card">
+
+        <h2>04 | مقارنة بين المنصات</h2>
+
+        <div class="table-box">
+
+            <table>
+
+                <tr>
+                    <th>اسم المنصة</th>
+                    <th>الغرض الأساسي</th>
+                    <th>نوع التجارة</th>
+                </tr>
+
+                <tr>
+                    <td>أمازون</td>
+                    <td>التسوق عبر الإنترنت</td>
+                    <td>B2C</td>
+                </tr>
+
+                <tr>
+                    <td>إيباي</td>
+                    <td>بيع وشراء المنتجات</td>
+                    <td>C2C</td>
+                </tr>
+
+                <tr>
+                    <td>شوبيفاي</td>
+                    <td>إنشاء المتاجر الإلكترونية</td>
+                    <td>B2C</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- الخاتمة -->
+
+    <section class="card">
+
+        <h2>05 | الخاتمة</h2>
+
+        <p>
+        في الختام، أصبحت التجارة الإلكترونية جزءًا مهمًا
+        من الحياة اليومية، حيث ساهمت في تسهيل عمليات البيع
+        والشراء وتوفير فرص جديدة للأفراد والشركات.
+        ومع استمرار التطور التكنولوجي، من المتوقع أن
+        تزداد أهمية التجارة الإلكترونية في المستقبل.
+        </p>
+
+    </section>
+
+    <!-- المراجع -->
+
+    <section class="card" id="references">
+
+        <h2>06 | المراجع</h2>
+
+        <ul>
+
+            <li>
+                <a href="https://www.amazon.com" target="_blank">
+                    موقع أمازون
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.ebay.com" target="_blank">
+                    موقع إيباي
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.shopify.com" target="_blank">
+                    موقع شوبيفاي
+                </a>
+            </li>
+
+        </ul>
+
+    </section>
+
+</div>
+
+<!-- الأزرار -->
+
+<div class="actions">
+
+    <button onclick="changeMode()">
+        تغيير لون الخلفية
+    </button>
+
+    <button onclick="goTop()">
+        العودة إلى الأعلى ↑
+    </button>
+
+</div>
+
+<footer>
+
+    <p>التجارة الإلكترونية</p>
+
+    <p>تم إعداد البحث باستخدام HTML و CSS و JavaScript</p>
+
+    <p>2026</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script>
+
+// إظهار رسالة الترحيب
+function welcome() {
+
+    let message = document.getElementById("message");
+
+    message.style.display = "block";
+
+    message.innerHTML =
+    "❤️ أهلاً وسهلاً بكم في بحث التجارة الإلكترونية، نتمنى لكم قراءة ممتعة ❤️";
+
+}
+
+// تغيير لون الخلفية
+function changeMode() {
+
+    document.body.classList.toggle("dark");
+
+}
+
+// العودة إلى أعلى الصفحة
+function goTop() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html>
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html>
